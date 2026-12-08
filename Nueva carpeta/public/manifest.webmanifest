@@ -1,0 +1,16 @@
+{
+  "id": "/",
+  "name": "SUEXPRESS · App de prueba",
+  "short_name": "SUEXPRESS",
+  "description": "Demo de pasajes de bus entre Colombia y Venezuela.",
+  "lang": "es",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f6f8fb",
+  "theme_color": "#0b192a",
+  "icons": [
+    { "src": "/img/suexpress-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/img/suexpress-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
